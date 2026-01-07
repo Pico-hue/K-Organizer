@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>K'Organizer</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar bg-dark navbar-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand">K'Organizer</a>
+            <form class="d-flex">
+                <input class="form-control me-2" type="search" placeholder="Search">
+                <button class="btn btn-outline-success">Search</button>
+            </form>
+        </div>
+    </nav>
+
+    <!-- PRODUK -->
+    <div class="container mt-4">
+        <div class="row g-4">
+
+            <!-- EVENT -->
+            <div class="col-12 col-sm-6 col-md-3">
+                <div class="card h-100 d-flex flex-column">
+                    <h5 class="card-header text-center">EVENT</h5>
+                    <div class="card-body d-flex flex-column text-center">
+                        <h5 class="card-title">Event Organizer</h5>
+                        <img src="KORGANIZER_LOGO.png" class="img-fluid my-3"
+                             style="max-height:120px; object-fit:contain;">
+                        <p class="card-text">Kami siap mengatur event online & offline.</p>
+
+                        <button class="btn btn-primary mt-auto w-100"
+                                data-bs-toggle="modal"
+                                data-bs-target="#eventModal">
+                            Lihat Detail
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CREATIVE TEAM -->
+            <div class="col-12 col-sm-6 col-md-3">
+                <div class="card h-100 d-flex flex-column">
+                    <h5 class="card-header text-center">CREATIVE TEAM</h5>
+                    <div class="card-body d-flex flex-column text-center">
+                        <h5 class="card-title">Creative Team</h5>
+                        <img src="KORGANIZER_LOGO.png" class="img-fluid my-3"
+                             style="max-height:120px; object-fit:contain;">
+                        <p class="card-text">Tim kreatif profesional & solid.</p>
+
+                        <button class="btn btn-primary mt-auto w-100"
+                                data-bs-toggle="modal"
+                                data-bs-target="#creativeModal">
+                            Lihat Detail
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AGENCY -->
+            <div class="col-12 col-sm-6 col-md-3">
+                <div class="card h-100 d-flex flex-column">
+                    <h5 class="card-header text-center">AGENCY</h5>
+                    <div class="card-body d-flex flex-column text-center">
+                        <h5 class="card-title">Agency</h5>
+                        <img src="KORGANIZER_LOGO.png" class="img-fluid my-3"
+                             style="max-height:120px; object-fit:contain;">
+                        <p class="card-text">Manajemen talent & brand.</p>
+
+                        <button class="btn btn-primary mt-auto w-100"
+                                data-bs-toggle="modal"
+                                data-bs-target="#agencyModal">
+                            Lihat Detail
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DESIGNER -->
+            <div class="col-12 col-sm-6 col-md-3">
+                <div class="card h-100 d-flex flex-column">
+                    <h5 class="card-header text-center">DESIGNER</h5>
+                    <div class="card-body d-flex flex-column text-center">
+                        <h5 class="card-title">Graphic Designer</h5>
+                        <img src="KORGANIZER_LOGO.png" class="img-fluid my-3"
+                             style="max-height:120px; object-fit:contain;">
+                        <p class="card-text">Desain modern & profesional.</p>
+
+                        <button class="btn btn-primary mt-auto w-100"
+                                data-bs-toggle="modal"
+                                data-bs-target="#designerModal">
+                            Lihat Detail
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- MODALS -->
+    <!-- EVENT MODAL -->
+    <div class="modal fade" id="eventModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Detail Event</h5>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <ul>
+                        <li>Event Online & Offline</li>
+                        <li>Turnamen</li>
+                        <li>Community Gathering</li>
+                        <li>Launching Produk</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CREATIVE MODAL -->
+    <div class="modal fade" id="creativeModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Creative Team</h5>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Tim kreatif untuk konten, event, dan branding.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- AGENCY MODAL -->
+    <div class="modal fade" id="agencyModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Agency</h5>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Manajemen talent & kerjasama brand.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- DESIGNER MODAL -->
+    <div class="modal fade" id="designerModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Designer</h5>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Desain poster, banner, logo, dan kebutuhan visual.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
